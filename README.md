@@ -4,8 +4,6 @@
 
 From [neon1](https://neon1.tech).
 
-**Status:** stable. Accuracy and source updates only, no new modules for now.
-
 ---
 
 You're the person everyone calls when the Wi-Fi drops, a parent's phone is full, or a strange text arrives. You don't need to be an expert. This handbook helps you set things up once so you stop fixing the same problems.
