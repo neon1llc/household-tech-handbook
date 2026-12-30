@@ -4,10 +4,14 @@ Copyright (c) 2026 neon1 LLC (neon1.tech)
 Household Tech Handbook is a neon1 project: a household tech handbook for the people who look after a family's devices and accounts.
 https://github.com/neon1llc/household-tech-handbook
 
-Required credit: "Based on Household Tech Handbook by neon1 (neon1.tech)"
+Required credit: "Based on Household Tech Handbook by neon1 (neon1.tech), CC BY-SA 4.0"
 
 Written material (everything except tools/ and .github/) is under CC BY-SA 4.0,
 see LICENSE. Code (tools/ and .github/) is under the MIT License, see LICENSE-CODE.
-The names "Household Tech Handbook" and "neon1" and the neon1 logo are reserved, see TRADEMARK.md.
+The names "Household Tech Handbook" and "neon1" and the neon1 logo are reserved, see
+https://github.com/neon1llc/.github/blob/main/TRADEMARK.md
+
+Material adapted from others keeps its own license and is credited on each
+page and in ATTRIBUTIONS.md.
 
 Keep this file in copies and adaptations.
